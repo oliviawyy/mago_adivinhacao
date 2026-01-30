@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> O Mago da Adivinhação! 🧙‍♂️✨</title>
+
+    <style>
+         body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: blueviolet;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }
+    </style>
+
+</head>
+<body>
+   <div class="container">
+
+        <h1>🧙‍♂️ O Mago da Adivinhacao!</h1>
+
+        <p class="sub">Clique no botão abaixo e siga as instruçoes magicas da calculadora</p>
+
+        <button onclick="mago()">Iniciar o Feitiço</button>
+        <button onclick="alert('Fui clicado')">Clique Aqui</button>
+        
+
+        <p class="nota">Quer tentar de novo? Clique novamente no botão.🔮</p>
+   </div>
+    
+   <script>
+        // funcao que sera chamada(invocada()) no evento de click no botão
+        function mago() {
+            alert('🔮 Coé, família! Sou o Mago do Palpite. Já saca o radinho e a calculadora que o bagulho vai ficar doido. Vamo que vamo!')
+
+            // usuario escolhe o resultado final desejado
+            let desejado = prompt('Diz aí, qual número você quer que apareça na minha visão no final?')
+
+            // o valor escolhido em dobro
+            let soma = Number(desejado) *2
+
+            alert('Papo de visão, anota a fita: quando eu falar pra SOMAR, você soma e não mosca!');
+            alert('Agora pega a calculadora aí, sem errar o passo!');
+
+        };
+   </script>
+   
+
+</body>
+</html>

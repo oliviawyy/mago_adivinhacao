@@ -1,0 +1,10 @@
+ alert('🔮Saudações eu sou o Mago da Adivinhação. Prepare sua calculadora! Vamos começar!');
+        // Criar uma variavel para armazenar o vallor que o usuairo irá digitar.
+        let pergunta = Number(prompt('Qual numero voce quer ver no final?'));
+        alert('muito bem anote a intrucao sagrada: quando eu disser para SOMAR ');
+        alert('agora pegue sua calculadora');
+        alert('multiplique por 2');
+        alert('some por 70');
+        alert('divida por 2');
+        alert('subtraia o primeiro numero que voce digitou na calculadora');
+        alert('Se funcionou, celebre com um "Abracadabra". Se nao, o duende invisivel da calculadora aprontou de novo! Tente outra vez');

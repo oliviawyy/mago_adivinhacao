@@ -1,3 +1,17 @@
+ LOGICA 
+
+1- perguntar ao usuario que numero ele quer que saia na calculadora 
+2- armazenar esse valor
+2- multiplicar esse valor por 2
+3- somar um numero
+4- dividir por 2
+5- subtrair o resultado da divisao com o primeiro numero que o usuario pensou 
+6- É ISSO
+ 
+ 
+ 
+ 
+ //////////////////////////////////////////////////////
  alert('🔮Saudações eu sou o Mago da Adivinhação. Prepare sua calculadora! Vamos começar!');
         // Criar uma variavel para armazenar o vallor que o usuairo irá digitar.
         let pergunta = Number(prompt('Qual numero voce quer ver no final?'));
@@ -8,3 +22,17 @@
         alert('divida por 2');
         alert('subtraia o primeiro numero que voce digitou na calculadora');
         alert('Se funcionou, celebre com um "Abracadabra". Se nao, o duende invisivel da calculadora aprontou de novo! Tente outra vez');
+
+
+
+
+
+         body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: blueviolet;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }

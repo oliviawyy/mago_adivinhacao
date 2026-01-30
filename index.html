@@ -1,38 +1,90 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> O Mago da Adivinhação! 🧙‍♂️✨</title>
 
     <style>
-         body{
+        body {
             display: flex;
             justify-content: center;
             align-items: center;
-            background: blueviolet;
+            background-image: linear-gradient(to right, rgb(120, 35, 255), rgb(184, 107, 255));
             width: 100vw;
             height: 100vh;
             overflow: hidden;
+            font-family: 'Montserrat', sans-serif;
+            font-size: large;
+        }
+
+        .container {
+            max-width: 700px;
+            padding: 40px;
+            background: rgba(245, 232, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 10px 30px rgba(173, 216, 230, 0.3);
+            text-align: center;
+            margin: 20px;
+        }
+
+        button {
+            background-color: #ae6fff;
+            color: white;
+            padding: 14px 16px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3 ease;
+        }
+
+        .mago-icon {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .content p {
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-weight: 700;
+            color: #711afd;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        img {
+            border-radius: 50%;
+            display: block;
+            margin: auto;
+            width: 17%;
         }
     </style>
 
 </head>
+
 <body>
-   <div class="container">
-
-        <h1>🧙‍♂️ O Mago da Adivinhacao!</h1>
-
-        <p class="sub">Clique no botão abaixo e siga as instruçoes magicas da calculadora</p>
-
+    <div class="container">
+        <span class="mago-icon">✨🔮</span>
+        <h1>🧙‍♂️ O Mago da Adivinhação!</h1>
+        <p class="sub">Clique no botão abaixo e siga as instruçoes do Mago na sua calculadora!</p>
         <button onclick="mago()">Iniciar o Feitiço</button>
-        <button onclick="alert('Fui clicado')">Clique Aqui</button>
-        
-
         <p class="nota">Quer tentar de novo? Clique novamente no botão.🔮</p>
-   </div>
-    
-   <script>
+        <img src="/unnamed (1).jpg" alt="mago">
+    </div>
+
+    <script>
         // funcao que sera chamada(invocada()) no evento de click no botão
         function mago() {
             alert('🔮 Coé, família! Sou o Mago do Palpite. Já saca o radinho e a calculadora que o bagulho vai ficar doido. Vamo que vamo!')
@@ -41,14 +93,22 @@
             let desejado = prompt('Diz aí, qual número você quer que apareça na minha visão no final?')
 
             // o valor escolhido em dobro
-            let soma = Number(desejado) *2
+            let soma = Number(desejado) * 2
 
             alert('Papo de visão, anota a fita: quando eu falar pra SOMAR, você soma e não mosca!');
             alert('Agora pega a calculadora aí, sem errar o passo!');
 
+            alert('Multiplica por 2, pra dobrar a carga.');
+
+            alert('Divide por 2, na disciplina.');
+
+            alert('Subtrai o primeiro número que você jogou no início, pra limpar a cena.');
+
+            alert('Se o resultado bateu, solta o "Abracadabra" e comemora que a firma tá rica! Se não, foi o duende talarico que bagunçou o cálculo. Tenta a sorte de novo, jão!');
         };
-   </script>
-   
+    </script>
+
 
 </body>
+
 </html>
